@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="15" alignment="CENTER"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.restaurant.restaurantmanagementsystem.CustomerController"
+      prefWidth="900" prefHeight="600">
+
+    <Label text="Customer Management"
+           style="-fx-font-size: 24px; -fx-font-weight: bold;"/>
+
+    <TextField fx:id="customerNameField"
+               promptText="Customer Name"
+               maxWidth="300"/>
+
+    <TextField fx:id="phoneField"
+               promptText="Phone Number"
+               maxWidth="300"/>
+
+    <TextField fx:id="emailField"
+               promptText="Email"
+               maxWidth="300"/>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="Add Customer" onAction="#addCustomer"/>
+        <Button text="Update Customer" onAction="#updateCustomer"/>
+        <Button text="Delete Customer" onAction="#deleteCustomer"/>
+    </HBox>
+
+    <TableView fx:id="customerTable"
+               prefWidth="600" prefHeight="250">
+        <columns>
+            <TableColumn fx:id="nameColumn"
+                         text="Name" prefWidth="200"/>
+            <TableColumn fx:id="phoneColumn"
+                         text="Phone" prefWidth="200"/>
+            <TableColumn fx:id="emailColumn"
+                         text="Email" prefWidth="200"/>
+        </columns>
+    </TableView>
+    <Button text="Back to Home" onAction="#onBackToHomeClick"/>
+</VBox>

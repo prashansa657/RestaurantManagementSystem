@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.restaurant.restaurantmanagementsystem.OrderController"
+      spacing="10">
+
+    <Label text="Order Management"/>
+
+    <TextField fx:id="customerNameField"
+               promptText="Customer Name"/>
+
+    <TextField fx:id="itemNameField"
+               promptText="Item Name"/>
+
+    <TextField fx:id="quantityField"
+               promptText="Quantity"/>
+
+    <Button text="Add Order" onAction="#addOrder"/>
+
+    <Button text="Update Order" onAction="#updateOrder"/>
+
+    <Button text="Delete Order" onAction="#deleteOrder"/>
+
+    <Button text="Back to Home" onAction="#onBackToHomeClick"/>
+
+    <TableView fx:id="orderTable">
+        <columns>
+            <TableColumn fx:id="customerColumn"
+                         text="Customer" prefWidth="130"/>
+            <TableColumn fx:id="itemColumn"
+                         text="Item" prefWidth="130"/>
+            <TableColumn fx:id="quantityColumn"
+                         text="Quantity" prefWidth="100"/>
+            <TableColumn fx:id="priceColumn"
+                         text="Total Price" prefWidth="120"/>
+        </columns>
+    </TableView>
+
+</VBox>

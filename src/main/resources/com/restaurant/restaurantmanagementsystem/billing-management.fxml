@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.restaurant.restaurantmanagementsystem.BillingController"
+      spacing="10">
+
+    <Label text="Billing Management"/>
+
+    <TextField fx:id="customerNameField"
+               promptText="Customer Name"/>
+
+    <Button text="Generate Bill"
+            onAction="#generateBill"/>
+
+    <Label fx:id="totalLabel"
+           text="Total Amount: 0.00"/>
+
+    <Button text="Back to Home"
+            onAction="#onBackToHomeClick"/>
+
+</VBox>

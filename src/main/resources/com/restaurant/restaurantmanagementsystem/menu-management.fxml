@@ -1,0 +1,60 @@
+
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+
+<VBox alignment="CENTER"
+      spacing="15"
+      xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.restaurant.restaurantmanagementsystem.MenuController">
+
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="MENU MANAGEMENT"
+           style="-fx-font-size: 22px; -fx-font-weight: bold;"/>
+
+    <HBox spacing="10" alignment="CENTER">
+        <TextField fx:id="itemNameField" promptText="Item Name"/>
+        <TextField fx:id="categoryField" promptText="Category"/>
+        <TextField fx:id="priceField" promptText="Price"/>
+    </HBox>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="Add Item"
+                onAction="#addItem"/>
+
+        <Button text="Update Item"
+                onAction="#updateItem"/>
+
+        <Button text="Delete Item"
+                onAction="#deleteItem"/>
+    </HBox>
+
+
+    <TableView fx:id="menuTable"
+               prefHeight="200"
+               prefWidth="450">
+        <columns>
+            <TableColumn fx:id="nameColumn"
+                         text="Item Name"
+                         prefWidth="150"/>
+
+            <TableColumn fx:id="categoryColumn"
+                         text="Category"
+                         prefWidth="150"/>
+
+            <TableColumn fx:id="priceColumn"
+                         text="Price"
+                         prefWidth="120"/>
+        </columns>
+    </TableView>
+
+
+    <Button text="Back to Home" onAction="#onBackToHomeClick"/>
+
+</VBox>
